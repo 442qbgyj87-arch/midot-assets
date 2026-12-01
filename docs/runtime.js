@@ -105,6 +105,61 @@
     phone: "51 908853270"
   },
 
+  // Wave: Action1 users migrating to centralized automatic signature.
+  "lina.marin@midot.com": {
+    template: "reporte",
+    name: "Lina Marín",
+    title: "Business Manager Colombia",
+    company: "MIDOT",
+    region: "COLOMBIA Y LATAM",
+    phone: "57 3115316305"
+  },
+
+  "maria.illanes@midot.com": {
+    template: "mindsafe",
+    name: "Francisca Illanes",
+    title: "KEY ACCOUNT MANAGER MINDSAFE",
+    company: "MindSafe",
+    region: "CHILE",
+    phone: "56 946387381"
+  },
+
+  "jesus.argumedo@midot.com.mx": {
+    template: "mindsafe",
+    name: "Jesús Argumedo",
+    title: "SR. CONSULTANT MINDSAFE",
+    company: "MindSafe",
+    region: "MÉXICO",
+    phone: "5548480455"
+  },
+
+  "irais.meneses@midot.com.mx": {
+    template: "ambos",
+    name: "Dalia Meneses",
+    title: "TELEMEETING REPRESENTATIVE",
+    company: "MIDOT-MindSafe",
+    region: "MÉXICO",
+    phone: "5666784853"
+  },
+
+  "sonia.guzman@midot.com.mx": {
+    template: "reporte",
+    name: "Sonia Guzmán",
+    title: "KEY ACCOUNT MANAGER",
+    company: "MIDOT",
+    region: "MÉXICO",
+    phone: "5517628705"
+  },
+
+  "privacidad@midot.com.mx": {
+    template: "ambos",
+    name: "Miguel Ángel Salinas",
+    title: "COLLECTION ASSISTANT ANALYST",
+    company: "MIDOT-MindSafe",
+    region: "MÉXICO",
+    phone: "5561222553"
+  },
+
   "alejandra.santamaria@midot.com.mx": {
     template: "reporte",
     name: "Alejandra Santamaría",
@@ -223,7 +278,7 @@
   },
 
   "cuentasporpagar@midot.com.mx": {
-    template: null,
+    template: "ambos",
     name: "Sofía de la Rosa",
     title: "BECARIA FINANZAS",
     company: "MIDOT-MindSafe",
