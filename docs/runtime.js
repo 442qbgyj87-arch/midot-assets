@@ -160,6 +160,32 @@
     phone: "5561222553"
   },
 
+  "mercedes.blas@midot.com": {
+    template: "ambos",
+    name: "Mercedes Blas",
+    title: "ADMINISTRATIVE ASSISTANT",
+    company: "MIDOT-MindSafe",
+    region: "PERÚ",
+    phone: "51 922849171"
+  },
+
+  "vanesa.munoz@midot.com": {
+    template: "reporte",
+    name: "Vanesa Muñoz",
+    title: "Key Account Manager",
+    company: "MIDOT",
+    region: "COLOMBIA",
+    phone: "57 3152576907"
+  },
+
+  "jaim.levi@midot.com": {
+    template: "ambos",
+    name: "Jaim Levi",
+    title: "BUSINESS INTELIGENCE SPECIALIST",
+    company: "MIDOT-MindSafe",
+    region: "LATAM"
+  },
+
   "alejandra.santamaria@midot.com.mx": {
     template: "reporte",
     name: "Alejandra Santamaría",
@@ -215,7 +241,7 @@
   },
 
   "jheymi@midot.com": {
-    template: null,
+    template: "ambos",
     name: "Jheymi Fernández",
     title: "KEY ACCOUNT MANAGER MINDSAFE",
     company: "MIDOT-MindSafe",
