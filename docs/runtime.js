@@ -507,7 +507,7 @@
 '<tr><td><font face="Arial" size="2">' +
 displayText(user.contactStyle === "english" ? "E-mail: " : "") +
 '<a href="mailto:' + escapeHtml(email) + '">' +
-displayText(email) +
+escapeHtml(email) +
 '</a></font></td></tr>' +
 
 (user.web ?
