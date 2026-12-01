@@ -15,7 +15,7 @@
   // Fase siguiente: estos perfiles se configuran aqui, pero requieren asignacion en M365.
   // template: null = inactivo hasta verificar identidad/correo corporativo.
   "leticia.cabrera@midot.com.mx": {
-    template: null,
+    template: "reporte",
     name: "Leticia Cabrera",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
@@ -24,7 +24,7 @@
   },
 
   "susana.lechuga@midot.com.mx": {
-    template: null,
+    template: "reporte",
     name: "Susana Lechuga",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
