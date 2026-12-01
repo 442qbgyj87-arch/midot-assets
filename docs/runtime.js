@@ -466,47 +466,54 @@
   var name = user.name ||
     (profile && profile.displayName) || email;
 
+  // Paola has a separately approved, customized signature. Preserve its casing.
+  // Uppercase visible signature text only; never uppercase link targets or user data.
+  var uppercaseVisibleText = email !== "paola.uribe@midot.com";
+  function displayText(value) {
+    return escapeHtml(uppercaseVisibleText ? String(value == null ? "" : value).toUpperCase() : value);
+  }
+
   var html =
     '<table role="presentation" border="0" cellpadding="0" cellspacing="0">' +
 
     '<tr><td><font face="Arial" color="#242424" size="3"><b>' +
-    escapeHtml(name) +
+    displayText(name) +
     '</b></font></td></tr>' +
 
     (user.title ?
       '<tr><td><font face="Arial" size="2">' +
-      escapeHtml(user.title) +
+      displayText(user.title) +
       '</font></td></tr>' : '') +
 
     (user.company ?
       '<tr><td><font face="Arial" size="2">' +
-      escapeHtml(user.company) +
+      displayText(user.company) +
       '</font></td></tr>' : '') +
 
     (user.region ?
       '<tr><td><font face="Arial" size="2">' +
-      escapeHtml(user.region) +
+      displayText(user.region) +
       '</font></td></tr>' : '') +
 
     
 (user.phone ?
   '<tr><td><font face="Arial" size="2">' +
-  (user.contactStyle === "english" ? "Mobile: " : "Cel.: ") +
-  escapeHtml(user.phone) +
+  displayText(user.contactStyle === "english" ? "Mobile: " : "Cel.: ") +
+  displayText(user.phone) +
   '</font></td></tr>' : '') +
 
 
    
 '<tr><td><font face="Arial" size="2">' +
-(user.contactStyle === "english" ? "E-mail: " : "") +
+displayText(user.contactStyle === "english" ? "E-mail: " : "") +
 '<a href="mailto:' + escapeHtml(email) + '">' +
-escapeHtml(email) +
+displayText(email) +
 '</a></font></td></tr>' +
 
 (user.web ?
-  '<tr><td><font face="Arial" size="2">Web: ' +
+  '<tr><td><font face="Arial" size="2">' + displayText("Web: ") +
   '<a href="https://' + escapeHtml(user.web) + '">' +
-  escapeHtml(user.web) +
+  displayText(user.web) +
   '</a></font></td></tr>' : '') +
 
 '</table>';
