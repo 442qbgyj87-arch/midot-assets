@@ -497,7 +497,7 @@
   "paola.uribe@midot.com": {
     template: "reporte",
     name: "Paola Uribe Gómez",
-    title: "HEAD OF SALES ENTERPRISE",
+    title: "Head of Sales Enterprise & CX LATAM",
     phone: "(+52) 5580223418",
     web: "www.midot.com",
     contactStyle: "english"
