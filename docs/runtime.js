@@ -16,7 +16,7 @@
   // template: null = inactivo hasta verificar identidad/correo corporativo.
   "leticia.cabrera@midot.com.mx": {
     template: "reporte",
-    name: "Leticia Cabrera",
+    name: "LETICIA CABRERA",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "MÉXICO",
@@ -25,7 +25,7 @@
 
   "susana.lechuga@midot.com.mx": {
     template: "reporte",
-    name: "Susana Lechuga",
+    name: "SUSANA LECHUGA",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "MÉXICO",
@@ -34,27 +34,27 @@
 
   "lorena.parra@midot.com.mx": {
     template: "ambos",
-    name: "Lorena Parra",
+    name: "LORENA PARRA",
     title: "TELEMEETING COORDINATOR LATAM",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5580223120"
   },
 
   "claudia.vazquez@midot.com.mx": {
     template: "ambos",
-    name: "Claudia Vázquez",
+    name: "CLAUDIA VÁZQUEZ",
     title: "SALES SUPPORT SPECIALIST",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5585801933"
   },
 
   "facturacion.cobranza@midot.com.mx": {
     template: "ambos",
-    name: "Angélica Mejía",
+    name: "ANGÉLICA MEJÍA",
     title: "BILLING AND COLLECTION SPECIALIST",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "MÉXICO",
     phone: "5543939610"
   },
@@ -62,34 +62,34 @@
   // Pilotos adicionales Outlook clasico: conservar firma local Action1 durante pruebas.
   "victor.melgarejo@midot.com.mx": {
     template: "mindsafe",
-    name: "Víctor Melgarejo",
+    name: "VÍCTOR MELGAREJO",
     title: "KEY ACCOUNT MANAGER MINDSAFE",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "MÉXICO",
     phone: "5619989469"
   },
 
   "tereza.mayer@midot.com.mx": {
     template: "ambos",
-    name: "Tereza Mayer",
+    name: "TEREZA MAYER",
     title: "HEAD OF MARKETING & E-COMMERCE",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5579166324"
   },
 
   "lilith.sanchez@midot.com.mx": {
     template: "ambos",
-    name: "Lilith Sánchez",
+    name: "LILITH SÁNCHEZ",
     title: "HEAD OF HUMAN RESOURCES LATAM",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5580576776"
   },
 
   "mariella.reyes@midot.com": {
     template: "reporte",
-    name: "Mariella Reyes",
+    name: "MARIELLA REYES",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "PERÚ",
@@ -98,9 +98,9 @@
 
   "jean.macavilca@midot.com": {
     template: "ambos",
-    name: "Jean Macavilca",
+    name: "JEAN MACAVILCA",
     title: "TELEMEETING REPRESENTATIVE",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "PERÚ",
     phone: "51 908853270"
   },
@@ -108,8 +108,8 @@
   // Wave: Action1 users migrating to centralized automatic signature.
   "lina.marin@midot.com": {
     template: "reporte",
-    name: "Lina Marín",
-    title: "Business Manager Colombia",
+    name: "LINA MARÍN",
+    title: "BUSINESS MANAGER COLOMBIA",
     company: "MIDOT",
     region: "COLOMBIA Y LATAM",
     phone: "57 3115316305"
@@ -117,34 +117,34 @@
 
   "maria.illanes@midot.com": {
     template: "mindsafe",
-    name: "Francisca Illanes",
+    name: "FRANCISCA ILLANES",
     title: "KEY ACCOUNT MANAGER MINDSAFE",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "CHILE",
     phone: "56 946387381"
   },
 
   "jesus.argumedo@midot.com.mx": {
     template: "mindsafe",
-    name: "Jesús Argumedo",
+    name: "JESÚS ARGUMEDO",
     title: "SR. CONSULTANT MINDSAFE",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "MÉXICO",
     phone: "5548480455"
   },
 
   "irais.meneses@midot.com.mx": {
     template: "ambos",
-    name: "Dalia Meneses",
+    name: "DALIA MENESES",
     title: "TELEMEETING REPRESENTATIVE",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "MÉXICO",
     phone: "5666784853"
   },
 
   "sonia.guzman@midot.com.mx": {
     template: "reporte",
-    name: "Sonia Guzmán",
+    name: "SONIA GUZMÁN",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "MÉXICO",
@@ -153,26 +153,26 @@
 
   "privacidad@midot.com.mx": {
     template: "ambos",
-    name: "Miguel Ángel Salinas",
+    name: "MIGUEL ÁNGEL SALINAS",
     title: "COLLECTION ASSISTANT ANALYST",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "MÉXICO",
     phone: "5561222553"
   },
 
   "mercedes.blas@midot.com": {
     template: "ambos",
-    name: "Mercedes Blas",
+    name: "MERCEDES BLAS",
     title: "ADMINISTRATIVE ASSISTANT",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "PERÚ",
     phone: "51 922849171"
   },
 
   "vanesa.munoz@midot.com": {
     template: "reporte",
-    name: "Vanesa Muñoz",
-    title: "Key Account Manager",
+    name: "VANESA MUÑOZ",
+    title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "COLOMBIA",
     phone: "57 3152576907"
@@ -180,15 +180,15 @@
 
   "jaim.levi@midot.com": {
     template: "ambos",
-    name: "Jaim Levi",
+    name: "JAIM LEVI",
     title: "BUSINESS INTELIGENCE SPECIALIST",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM"
   },
 
   "alejandra.santamaria@midot.com.mx": {
     template: "reporte",
-    name: "Alejandra Santamaría",
+    name: "ALEJANDRA SANTAMARÍA",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "MÉXICO",
@@ -197,7 +197,7 @@
 
   "victor.lopez@midot.com.mx": {
     template: "reporte",
-    name: "Víctor López",
+    name: "VÍCTOR LÓPEZ",
     title: "ACCOUNT MANAGER",
     company: "MIDOT",
     region: "MÉXICO",
@@ -206,7 +206,7 @@
 
   "jessica.gonzalez@midot.com.mx": {
     template: "reporte",
-    name: "Jessica González",
+    name: "JESSICA GONZÁLEZ",
     title: "ACCOUNT MANAGER PYME",
     company: "MIDOT",
     region: "MÉXICO",
@@ -215,7 +215,7 @@
 
   "norma.escudero@midot.com.mx": {
     template: "reporte",
-    name: "Norma Escudero",
+    name: "NORMA ESCUDERO",
     title: "ACCOUNT MANAGER PYME",
     company: "MIDOT",
     region: "MÉXICO",
@@ -224,8 +224,8 @@
 
   "paula.mesa@midot.com": {
     template: "reporte",
-    name: "Paula Mesa",
-    title: "Key Account Manager",
+    name: "PAULA MESA",
+    title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "COLOMBIA",
     phone: "57 3183410684"
@@ -233,8 +233,8 @@
 
   "juliana.gomez@midot.com": {
     template: "reporte",
-    name: "Juliana Gómez",
-    title: "Key Account Manager Latam",
+    name: "JULIANA GÓMEZ",
+    title: "KEY ACCOUNT MANAGER LATAM",
     company: "MIDOT",
     region: "LATAM",
     phone: "57 3123923924"
@@ -242,130 +242,130 @@
 
   "jheymi@midot.com": {
     template: "ambos",
-    name: "Jheymi Fernández",
+    name: "JHEYMI FERNÁNDEZ",
     title: "KEY ACCOUNT MANAGER MINDSAFE",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "PERÚ",
     phone: "51 908853185"
   },
 
   "natasha.antequera@midot.com": {
     template: "ambos",
-    name: "Natasha Antequera",
+    name: "NATASHA ANTEQUERA",
     title: "CUSTOMER ENABLEMENT LEAD",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "569 86763518"
   },
 
   "jesus.nava@midot.com.mx": {
     template: "ambos",
-    name: "Jesús Nava",
+    name: "JESÚS NAVA",
     title: "HEAD OF FINANCE",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5513754419"
   },
 
   "fernanda.rodriguez@midot.com.mx": {
     template: "ambos",
-    name: "Fernanda Rodríguez",
+    name: "FERNANDA RODRÍGUEZ",
     title: "CUSTOMER SUCCESS MANAGER",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5523880742"
   },
 
   "maria.reynoso@midot.com.mx": {
     template: "ambos",
-    name: "María Reynoso",
+    name: "MARÍA REYNOSO",
     title: "TRAINING SPECIALIST",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5518939379"
   },
 
   "andrea.montano@midot.com.mx": {
     template: "ambos",
-    name: "Andrea Montaño",
+    name: "ANDREA MONTAÑO",
     title: "TELEMEETING REPRESENTATIVE",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "MÉXICO",
     phone: "5554192299"
   },
 
   "alfonso.valdivia@midot.com": {
     template: "ambos",
-    name: "Alfonso Valdivia",
+    name: "ALFONSO VALDIVIA",
     title: "PROJECT MANAGER",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "51 984185404"
   },
 
   "cuentasporpagar@midot.com.mx": {
     template: "ambos",
-    name: "Sofía de la Rosa",
+    name: "SOFÍA DE LA ROSA",
     title: "BECARIA FINANZAS",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "MÉXICO"
   },
 
   "marco.miranda@midot.com.mx": {
     template: "mindsafe",
-    name: "Marco Miranda",
+    name: "MARCO MIRANDA",
     title: "MARKETING SPECIALIST MINDSAFE",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "LATAM",
     phone: "5543451804"
   },
 
   "irais.ortiz@midot.com.mx": {
     template: "mindsafe",
-    name: "Irais Ortiz",
+    name: "IRAIS ORTIZ",
     title: "INDUSTRIAL SAFETY SR CONSULTANT",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "MÉXICO",
     phone: "5619938508"
   },
 
   "fabian.agudelo@midot.com": {
     template: "mindsafe",
-    name: "Fabián Agudelo",
-    title: "Key Account Manager Mindsafe",
-    company: "MindSafe",
+    name: "FABIÁN AGUDELO",
+    title: "KEY ACCOUNT MANAGER MINDSAFE",
+    company: "MINDSAFE",
     region: "COLOMBIA",
     phone: "57 3102090320"
   },
 
   "jorge.bustillos@midot.com": {
     template: "mindsafe",
-    name: "Jorge Bustillos",
+    name: "JORGE BUSTILLOS",
     title: "INDUSTRIAL SAFETY SR CONSULTANT",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "LATAM",
     phone: "51 959894575"
   },
 
   "cesar.perez@midot.com.mx": {
     template: "mindsafe",
-    name: "César Pérez",
+    name: "CÉSAR PÉREZ",
     title: "INDUSTRIAL SAFETY SR CONSULTANT",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "MÉXICO"
   },
 
   "javier.ortiz@midot.com": {
     template: "mindsafe",
-    name: "Javier Ortiz",
+    name: "JAVIER ORTIZ",
     title: "HEAD OF SAFETY CONSULTING",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "LATAM"
   },
 
    "ariana.sanchez@midot.com.mx": {
     template: "reporte",
-    name: "Ariana Sánchez",
+    name: "ARIANA SÁNCHEZ",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "MÉXICO",
@@ -374,7 +374,7 @@
 
    "pricila.alcala@midot.com.mx": {
     template: "reporte",
-    name: "Pricila Alcalá",
+    name: "PRICILA ALCALÁ",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "MÉXICO",
@@ -383,7 +383,7 @@
 
    "zully.sanchez@midot.com.mx": {
     template: "reporte",
-    name: "Zully Sánchez",
+    name: "ZULLY SÁNCHEZ",
     title: "KEY ACCOUNT MANAGER",
     company: "MIDOT",
     region: "MÉXICO",
@@ -392,9 +392,9 @@
 
    "adrian.torres@midot.com": {
     template: "ambos",
-    name: "Adrian Torres",
+    name: "ADRIAN TORRES",
     title: "IT LATAM",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5554315428"
   },
@@ -402,9 +402,9 @@
     
    "jimena.sandoval@midot.com.mx": {
     template: "ambos",
-    name: "Jimena Ramírez Sandoval",
+    name: "JIMENA RAMÍREZ SANDOVAL",
     title: "SUPPORT SPECIALIST",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5539503816"
   },
@@ -413,8 +413,8 @@
     
    "catalina.pemberty@midot.com": {
     template: "ambos",
-    name: "Catalina Pemberty",
-    title: "Support Specialist",
+    name: "CATALINA PEMBERTY",
+    title: "SUPPORT SPECIALIST",
     company: "MIDOT",
     region: "COLOMBIA",
     phone: "57 3183434714"
@@ -423,8 +423,8 @@
    // Eliana: BU sin definir; no insertar firma hasta confirmar plantilla.
    "eliana.velez@midot.com": {
     template: "ambos",
-    name: "Eliana Vélez",
-    title: "Administrative Assistant",
+    name: "ELIANA VÉLEZ",
+    title: "ADMINISTRATIVE ASSISTANT",
     company: "MIDOT",
     region: "COLOMBIA",
     phone: "57 3103776729"
@@ -432,9 +432,9 @@
 
    "jackelyne.leon@midot.com": {
     template: "mindsafe",
-    name: "Jackelyne León Palomino",
+    name: "JACKELYNE LEÓN PALOMINO",
     title: "SALES MANAGER MINDSAFE",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "PERÚ",
     phone: "51 959895539"
   },
@@ -442,25 +442,25 @@
  
    "marelynduarte@midot.com.mx": {
     template: "ambos",
-    name: "Marelyn González",
+    name: "MARELYN GONZÁLEZ",
     title: "TRAINING SPECIALIST",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5579337935"
   },
 
    "cristina.carreon@midot.com.mx": {
     template: "ambos",
-    name: "Cristina Carreón",
+    name: "CRISTINA CARREÓN",
     title: "TRAINING SPECIALIST",
-    company: "MIDOT-MindSafe",
+    company: "MIDOT-MINDSAFE",
     region: "LATAM",
     phone: "5545751823"
   },
 
    "gabriel.hernandez@midot.com.mx": {
     template: "reporte",
-    name: "Gabriel Hernandez",
+    name: "GABRIEL HERNANDEZ",
     title: "ACCOUNT MANAGER",
     company: "MIDOT",
     region: "MÉXICO",
@@ -469,7 +469,7 @@
 
    "carlos.giraldo@midot.com": {
     template: "reporte",
-    name: "Carlos Giraldo",
+    name: "CARLOS GIRALDO",
     title: "SALES MANAGER ENTERPRISE",
     company: "MIDOT",
     region: "PERÚ",
@@ -478,7 +478,7 @@
   
    "malory.zuluaga@midot.com": {
     template: "reporte",
-    name: "Malory Zuluaga",
+    name: "MALORY ZULUAGA",
     title: "KEY ACCOUNT MANAGER LATAM",
     company: "MIDOT",
     region: "LATAM",
@@ -487,7 +487,7 @@
 
   "giorgio.dacol@midot.com": {
     template: "reporte",
-    name: "Giorgio Da Col",
+    name: "GIORGIO DA COL",
     title: "MARKETING SPECIALIST ENTERPRISE",
     company: "MIDOT",
     region: "LATAM",
@@ -505,9 +505,9 @@
 
   "lorena.mercado@midot.com.mx": {
     template: "mindsafe",
-    name: "Lorena Mercado",
+    name: "LORENA MERCADO",
     title: "HEAD OF SALES MINDSAFE LATAM",
-    company: "MindSafe",
+    company: "MINDSAFE",
     region: "LATAM",
     phone: "5515255027"
   }
