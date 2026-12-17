@@ -60,15 +60,6 @@
   },
 
   // Pilotos adicionales Outlook clasico: conservar firma local Action1 durante pruebas.
-  "victor.melgarejo@midot.com.mx": {
-    template: "mindsafe",
-    name: "VÍCTOR MELGAREJO",
-    title: "KEY ACCOUNT MANAGER",
-    company: "MINDSAFE",
-    region: "MÉXICO",
-    phone: "5619989469"
-  },
-
   "tereza.mayer@midot.com.mx": {
     template: "ambos",
     name: "TEREZA MAYER",
@@ -187,11 +178,11 @@
   },
 
   "alejandra.santamaria@midot.com.mx": {
-    template: "reporte",
+    template: "mindsafe",
     name: "ALEJANDRA SANTAMARÍA",
     title: "KEY ACCOUNT MANAGER",
-    company: "MIDOT",
-    region: "MÉXICO",
+    company: "MINDSAFE",
+    region: "LATAM",
     phone: "5524352496"
   },
 
@@ -379,15 +370,6 @@
     company: "MIDOT",
     region: "MÉXICO",
     phone: "5560527645"
-  },
-
-   "zully.sanchez@midot.com.mx": {
-    template: "reporte",
-    name: "ZULLY SÁNCHEZ",
-    title: "KEY ACCOUNT MANAGER",
-    company: "MIDOT",
-    region: "MÉXICO",
-    phone: "9991753267"
   },
 
    "adrian.torres@midot.com": {
