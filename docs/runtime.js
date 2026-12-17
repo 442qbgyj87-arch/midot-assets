@@ -118,7 +118,7 @@
   "maria.illanes@midot.com": {
     template: "mindsafe",
     name: "FRANCISCA ILLANES",
-    title: "KEY ACCOUNT MANAGER",
+    title: "SENIOR KEY ACCOUNT MANAGER",
     company: "MINDSAFE",
     region: "CHILE",
     phone: "56 946387381"
